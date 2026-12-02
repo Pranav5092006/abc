@@ -2,7 +2,7 @@ import javax.management.RuntimeErrorException;
 
 public class apptest {
     public static void main (String[] args){
-        int a=10;
+        int a=0;
         int b=30;
 
         int sum=a+b;
