@@ -2,8 +2,8 @@ import javax.management.RuntimeErrorException;
 
 public class apptest {
     public static void main (String[] args){
-        int a=10;
-        int b=20;
+        int a=15;
+        int b=15;
 
         int sum=a+b;
         System.out.println("Testing Java Application");
